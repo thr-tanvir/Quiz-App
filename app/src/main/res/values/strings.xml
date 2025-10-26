@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+    <string name="question1">What is the Capital of Dhaka?</string>
+    <string name="welcome_text">Welcome to Gain Brain\nLet\'s test your Brain</string>
+    <string name="dashboard_massage" translatable="false">Discover Bangladesh like never before!🌍 Each quiz helps you learn more about our history, culture, and heritage.</string>
+    <string name="dashboard_text">Discover Bangladesh like never before! 🌏\nEach quiz helps you learn more about our history, culture, and heritage.</string>
+</resources>
